@@ -1,0 +1,9 @@
+{
+  "rom_name": "Glover (USA)",
+  "rom_sha1": ["270be17b3c8da9b88a7b99c2a545b0bce16837f4"],
+  "rom_copy": "recomp/glover.us.z64",
+  "steps": [
+    {"run": ["n64recomp", "glover.us.toml"], "cwd": "recomp"},
+    {"run": ["python", "tools/gen_recomp.py", "recomp/RecompiledFuncs", "gen"]}
+  ]
+}

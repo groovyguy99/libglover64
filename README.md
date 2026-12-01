@@ -56,16 +56,15 @@ C buttons and L/R as in the game.
 
 ## Build
 
-Windows, Visual Studio with clang-cl and Ninja:
+Windows, with Python 3, git, and Visual Studio 2022 or newer ("Desktop development with C++" plus "C++ Clang tools").
 
-    build.bat
+1. `python tools/setup.py "path/to/Glover (USA).z64"` (once). It checks the ROM, builds N64Recomp, and makes the
+   recompiled game code in `gen/` from your ROM. Any byte order (.z64, .n64, .v64) works.
+2. `build.bat` makes `build/glover64.dll`, `build/glover64.lib` and the test programs.
+3. Check it: `build\play_probe.exe recomp/glover.us.z64 120` should end with `textured tris 609 of 609`.
 
-To regenerate the recompiled code after changing overrides:
-
-    cd recomp && N64Recomp.exe glover.us.toml
-    python tools/gen_recomp.py recomp/RecompiledFuncs gen
-
-`recomp/glover.us.z64` is the user's ROM (not included).
+To use it in your game, link `glover64.lib`, include `include/libglover64.h`, and pass the ROM bytes to
+`glover64_global_init`. To regenerate the code after changing overrides in `tools/gen_recomp.py`, run setup again.
 
 ## Test programs (build/)
 
@@ -107,8 +106,5 @@ See PROGRESS.md.
 
 ## Not in this repository
 
-This repository holds source only. No game data is included, so you need your own copy of the game:
-
-- The ROM is not included.
-- The generated C code is not included. Make it again from your ROM with N64Recomp and the configs in `recomp/`.
-- Builds and the test dumps (textures, sounds, screenshots) are not included.
+No game data is included. `tools/setup.py` makes the generated code from your own ROM; the ROM and builds are never
+committed.
