@@ -1,0 +1,10 @@
+# libglover64 - N64Recomp config (Glover USA)
+[input]
+entrypoint = 0x80100000
+output_func_path = "RecompiledFuncs"
+symbols_file_path = "glover.us.syms.toml"
+rom_file_path = "glover.us.z64"
+
+[patches]
+stubs = ["func_801C7D80", "__osMapTLBRdb", "func_801C6DE4", "func_801C6630", "func_801C62B0", "func_8010DDD0", "func_8010D9CC", "func_8010D998", "func_8010D97C", "func_8010D898", "func_8010D860", ]
+ignored = []

@@ -1,0 +1,28 @@
+# Build output
+build/
+build_*/
+*.log
+build_have.txt
+build_needed.txt
+*.dll
+*.exe
+*.lib
+*.pdb
+*.obj
+__pycache__/
+
+# Game data is never shipped: bring your own ROM.
+*.z64
+*.n64
+*.v64
+gen/
+recomp/RecompiledFuncs/
+recomp/roms/
+tools/asmidx.pkl
+
+# State images and dumps made from the game
+tests/*.bin
+tests/out/
+tests/*.rgba
+tests/*.wav
+tests/*.png
