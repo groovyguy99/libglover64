@@ -27,3 +27,5 @@ tests/*.rgba
 tests/*.wav
 tests/*.png
 .deps/
+dist/
+build_release/

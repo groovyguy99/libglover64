@@ -1,0 +1,9 @@
+{
+  "name": "libglover64",
+  "library": "glover64",
+  "statemaker": "",
+  "headers": [
+    "include/libglover64.h"
+  ],
+  "readme": "libglover64 {version} for Windows x64\nGlover and his ball from Glover (N64) as a drop-in character library, the way libsm64 packages Mario.\n\nNo game data is in this download. You need your own Glover (USA) ROM (.z64, .n64 or .v64).\n\nIn your game, link glover64.lib (or load glover64.dll), include include/libglover64.h, and pass the ROM to\nglover64_global_init. The API and an example host are described at https://github.com/groovyguy99/libglover64\n\nNothing else is needed: no compiler, no Python, no Visual C++ redistributable.\n"
+}

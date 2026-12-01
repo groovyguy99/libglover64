@@ -7,6 +7,14 @@ collision, and reads his sound from the game's own sound engine. No ROM data shi
 
 ROM: `Glover (USA).z64`, header name "Glover", game code `NGVE`. Any byte order is accepted.
 
+## Download (no build needed)
+
+The [Releases](https://github.com/groovyguy99/libglover64/releases) page has a ready-made Windows x64 build:
+`glover64.dll`, `glover64.lib` and `include/libglover64.h`. All you need with it is your own Glover (USA) ROM:
+link `glover64.lib` (or load `glover64.dll`) in your game, include `libglover64.h` and pass the ROM to
+`glover64_global_init`. No compiler, Python or Visual C++ redistributable is needed. To build it yourself instead,
+see Build below.
+
 ## API (include/libglover64.h)
 
 | libsm64 | libglover64 | notes |
